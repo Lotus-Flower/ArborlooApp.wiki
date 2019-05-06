@@ -5,3 +5,7 @@
 5. Once the app indicates the connection was successful, tap the "Get Sensor Data" button
 6. Wait until confirmation appears on the screen and a check mark indicates the data has been received
 7. Hit the "Confirm" Button
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/9878534/57202006-4a96e700-6f6e-11e9-8928-759ae24d7ce3.gif"/>
+</p>
